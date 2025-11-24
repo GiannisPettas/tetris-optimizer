@@ -1,0 +1,25 @@
+# Input Format
+
+## Each tetromino block:
+- consists of exactly 4 lines
+- each line has exactly 4 characters
+- characters are '.' or '#'
+- blocks are separated by exactly one blank line
+
+## Validation Rules
+- must contain exactly 4 '#'
+- must be orthogonally connected
+- no invalid characters
+
+## Example of valid tetromino:
+..##
+.##.
+....
+....
+
+## Example of invalid tetromino:
+#..#
+....
+....
+....
+(reason: diagonal-only connectivity)
